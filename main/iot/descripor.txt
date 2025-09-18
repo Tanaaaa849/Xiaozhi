@@ -1,0 +1,82 @@
+"{ \
+    \"descriptors\": [ \
+        { \
+            \"description\": \"Speaker\", \
+            \"methods\": { \
+                \"SetMute\": { \
+                    \"description\": \"Set mute status\", \
+                    \"parameters\": { \
+                        \"mute\": { \
+                            \"description\": \"Mute status\", \
+                            \"type\": \"boolean\" \
+                        } \
+                    } \
+                }, \
+                \"SetVolume\": { \
+                    \"description\": \"Set volume level\", \
+                    \"parameters\": { \
+                        \"volume\": { \
+                            \"description\": \"Volume level[0-100]\", \
+                            \"type\": \"number\" \
+                        } \
+                    } \
+                } \
+            }, \
+            \"name\": \"Speaker\", \
+            \"properties\": { \
+                \"mute\": { \
+                    \"description\": \"Mute status\", \
+                    \"type\": \"boolean\" \
+                }, \
+                \"volume\": { \
+                    \"description\": \"Volume level[0-100]\", \
+                    \"type\": \"number\" \
+                } \
+            } \
+        }, \
+        { \
+            \"description\": \"LED light\", \
+            \"methods\": { \
+                \"bsp_led_control\": { \
+                    \"description\": \"Set LED light status\", \
+                    \"parameters\": { \
+                        \"status\": { \
+                            \"description\": \"LED status\", \
+                            \"type\": \"boolean\" \
+                        } \
+                    } \
+                } \
+            }, \
+            \"name\": \"LED light\", \
+            \"properties\": { \
+                \"status\": { \
+                    \"description\": \"LED status\", \
+                    \"type\": \"boolean\" \
+                } \
+            } \
+        }, \
+        { \
+            \"description\": \"LCD Display Screen\", \
+            \"methods\": { \
+                \"bsp_lcd_set_brightness\": { \
+                    \"description\": \"Set LED light status\", \
+                    \"parameters\": { \
+                        \"brightness\": { \
+                            \"description\": \"Brightness of LCD display screen[0-100]\", \
+                            \"type\": \"number\" \
+                        } \
+                    } \
+                } \
+            }, \
+            \"name\": \"LCD Display Screen\", \
+            \"properties\": { \
+                \"brightness\": { \
+                    \"description\": \"Brightness of LCD display screen\", \
+                    \"type\": \"number\" \
+                } \
+            } \
+        } \
+    ], \
+    \"type\": \"iot\", \
+    \"update\": true \
+}" 

@@ -1,0 +1,25 @@
+"{ \
+     \"states \": [ \
+        { \
+             \"name \":  \"Speaker \", \
+             \"state \": { \
+                 \"mute \": false, \
+                 \"volume \": 60 \
+            } \
+        }, \
+		{ \
+             \"name \":  \"LED Light\", \
+             \"state \": { \
+                 \"status \": false \
+            } \
+        }, \
+        { \
+             \"name \":  \"LCD Display Screen\", \
+             \"state \": { \
+                 \"brightness \": 50 \
+            } \
+        } \
+    ], \
+     \"type \":  \"iot \", \
+     \"update \": true \
+}"

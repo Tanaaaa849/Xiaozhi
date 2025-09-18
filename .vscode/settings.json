@@ -1,0 +1,34 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:/Espressif/frameworks/esp-idf-v5.5/",
+  "idf.pythonInstallPath": "C:\\Espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM6",
+  "idf.toolsPathWin": "C:\\Espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20241119\\xtensa-esp-elf\\bin\\xtensa-esp32s3-elf-gcc.exe",
+    "--compile-commands-dir=c:\\Users\\tanha\\Desktop\\Xiaozhi\\build"
+  ],
+  "idf.flashType": "UART",
+  "files.associations": {
+    "spi_flash_mmap.h": "c",
+    "esp_system.h": "c",
+    "application.h": "c",
+    "bsp_wifi.h": "c",
+    "manager.h": "c",
+    "ws.h": "c",
+    "activation.h": "c",
+    "bsp_sound.h": "c",
+    "audio_encoder.h": "c",
+    "esp_lvgl_port.h": "c",
+    "bsp_lcd.h": "c",
+    "lv_examples.h": "c"
+  }
+}

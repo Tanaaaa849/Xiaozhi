@@ -1,0 +1,23 @@
+idf_component_register(SRCS 
+                        "main.c"
+                        "app/application.c"
+                        "bsp/bsp_wifi.c"
+                        "commu/activation.c"
+                        "commu/ws.c"
+                        "bsp/bsp_sound.c"
+                        "audio_process/audio_sr.c"
+                        "audio_process/audio_encoder.c"
+                        "audio_process/audio_decoder.c"
+                        "display/display.c"
+                        "bsp/bsp_lcd.c"
+                        "iot/iot.c"
+                    INCLUDE_DIRS 
+                        "."
+                        "common/"
+                        "app/"
+                        "bsp/"
+                        "audio_process/"
+                        "commu/"
+                        "display/"
+                        "iot/"
+                    )
